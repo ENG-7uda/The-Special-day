@@ -1,0 +1,684 @@
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:root {
+    --cream: #FAF7F0;
+    --ivory: #F3EBDD;
+    --gold: #AD8951;
+    --dark-gold: #866638;
+    --brown: #574535;
+    --white: #FFFFFF;
+    --border: #E4D7C3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--brown);
+    font-family: 'Cormorant Garamond', serif;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+    overflow: hidden;
+
+    padding: 40px 20px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 40%,
+            #FFFFFF 0%,
+            #FAF7F0 55%,
+            #F0E5D3 100%
+        );
+}
+
+.hero::before,
+.hero::after {
+    content: "✿";
+    position: absolute;
+    color: #D8C39D;
+    opacity: 0.35;
+    font-size: 130px;
+    pointer-events: none;
+}
+
+.hero::before {
+    top: 8%;
+    left: 5%;
+    transform: rotate(-25deg);
+}
+
+.hero::after {
+    bottom: 8%;
+    right: 5%;
+    transform: rotate(25deg);
+}
+
+.hero-content {
+    max-width: 800px;
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 1.3s ease;
+}
+
+.subtitle {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 9vw, 105px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--brown);
+}
+
+.hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.small-divider {
+    color: var(--gold);
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.hero-description {
+    font-size: 23px;
+    font-style: italic;
+    margin-bottom: 18px;
+}
+
+.wedding-date {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--dark-gold);
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.main-btn {
+    background: var(--gold);
+    color: var(--white);
+
+    border: 1px solid var(--gold);
+    border-radius: 40px;
+
+    padding: 15px 35px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: var(--dark-gold);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(100, 70, 30, 0.15);
+}
+
+
+/* =========================
+   SCROLL INDICATOR
+========================= */
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+
+    color: var(--gold);
+}
+
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.countdown-section,
+.wedding-details,
+.guestbook {
+    padding: 100px 7%;
+    text-align: center;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--gold);
+}
+
+.section-heading h2 {
+    font-size: clamp(35px, 5vw, 48px);
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    font-size: 19px;
+    color: #927D63;
+}
+
+
+/* =========================
+   COUNTDOWN
+========================= */
+
+.countdown-section {
+    background: var(--ivory);
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.time-box {
+    width: 115px;
+    height: 115px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+.time-box span {
+    font-size: 38px;
+    color: var(--dark-gold);
+}
+
+.time-box small {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   WEDDING DETAILS
+========================= */
+
+.details-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.detail-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    padding: 40px 25px;
+
+    width: 280px;
+    transition: 0.3s;
+}
+
+.detail-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(100, 70, 30, 0.08);
+}
+
+.detail-icon {
+    color: var(--gold);
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.detail-card h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.detail-card p {
+    font-size: 17px;
+    margin: 7px 0;
+    color: #927D63;
+}
+
+.map-link {
+    display: inline-block;
+    margin-top: 20px;
+
+    color: var(--dark-gold);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 4px;
+}
+
+
+/* =========================
+   GUESTBOOK
+========================= */
+
+.guestbook {
+    background: var(--ivory);
+}
+
+.guest-form {
+    max-width: 600px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 35px;
+
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+
+.guest-form input,
+.guest-form textarea {
+    width: 100%;
+    padding: 18px 22px;
+
+    border: 1px solid #D8CDBD;
+    border-radius: 15px;
+
+    background: var(--white);
+    color: var(--brown);
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+.guest-form input:focus,
+.guest-form textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(173, 137, 81, 0.1);
+}
+
+.guest-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.guest-form input::placeholder,
+.guest-form textarea::placeholder {
+    color: #B5A58E;
+}
+
+.guest-form button {
+    align-self: center;
+    min-width: 200px;
+}
+
+
+/* =========================
+   GUEST MESSAGES
+========================= */
+
+.messages-container {
+    max-width: 700px;
+    margin: 70px auto 0;
+    text-align: left;
+}
+
+.messages-container h3 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.message-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    padding: 25px;
+    margin-bottom: 18px;
+
+    animation: fadeUp 0.5s ease;
+}
+
+.message-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-bottom: 15px;
+}
+
+.message-header strong {
+    font-size: 20px;
+    color: var(--dark-gold);
+}
+
+.message-header small {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    color: #A99A83;
+}
+
+.message-card p {
+    font-size: 19px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    text-align: center;
+    padding: 55px 20px;
+
+    background: var(--cream);
+    border-top: 1px solid var(--border);
+}
+
+.footer h2 {
+    font-size: 35px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.footer span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    color: var(--gold);
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 90vh;
+    }
+
+    .hero::before,
+    .hero::after {
+        font-size: 75px;
+    }
+    .hero-description {
+        font-size: 19px;
+    }
+
+    .countdown-section,
+    .wedding-details,
+    .guestbook {
+        padding: 75px 20px;
+    }
+
+    .countdown {
+        gap: 10px;
+    }
+
+    .time-box {
+        width: 85px;
+        height: 90px;
+    }
+
+    .time-box span {
+        font-size: 29px;
+    }
+
+    .details-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .detail-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .guest-form {
+        padding: 20px;
+    }
+
+    .message-card {
+        padding: 18px;
+    }
+
+    .message-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+/* Floral Wedding Frame */
+
+.floral-frame {
+    position: relative;
+    padding: 85px 55px;
+    border: 1px solid rgba(173, 137, 81, 0.35);
+    border-radius: 48% 48% 45% 45% / 25% 25% 20% 20%;
+    background: rgba(255, 255, 255, 0.22);
+    box-shadow: 0 0 35px rgba(173, 137, 81, 0.06);
+}
+
+/* Decorative flowers */
+
+.flower {
+    position: absolute;
+    color: #B99A6B;
+    font-size: 55px;
+    opacity: 0.75;
+    text-shadow: 0 2px 8px rgba(173, 137, 81, 0.15);
+}
+
+.flower-top-left {
+    top: -20px;
+    left: -15px;
+    transform: rotate(-30deg);
+}
+
+.flower-top-right {
+    top: -20px;
+    right: -15px;
+    transform: rotate(30deg);
+}
+
+.flower-bottom-left {
+    bottom: -20px;
+    left: -15px;
+    transform: rotate(30deg);
+}
+
+.flower-bottom-right {
+    bottom: -20px;
+    right: -15px;
+    transform: rotate(-30deg);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .floral-frame {
+        padding: 75px 15px;
+    }
+
+    .flower {
+        font-size: 38px;
+    }
+
+}
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.floral-frame {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* =========================
+   REALISTIC FLOWERS (image bouquets)
+========================= */
+
+/* the ✿ symbols in the hero corners are replaced by the real flowers */
+.hero::before,
+.hero::after {
+    content: none;
+}
+
+.flower-img {
+    position: absolute;
+    width: clamp(190px, 50vw, 290px);
+    height: auto;
+    pointer-events: none;
+    user-select: none;
+    z-index: 3;
+    filter: drop-shadow(0 4px 8px rgba(120, 90, 40, 0.12));
+}
+
+.flower-img.flower-top-left {
+    top: -45px;
+    left: -45px;
+}
+
+.flower-img.flower-top-right {
+    top: -45px;
+    right: -45px;
+    transform: scaleX(-1);
+}
+
+.flower-img.flower-bottom-left {
+    bottom: -45px;
+    left: -45px;
+    transform: scaleY(-1);
+}
+
+.flower-img.flower-bottom-right {
+    bottom: -45px;
+    right: -45px;
+    transform: scale(-1, -1);
+}
+
+.floral-frame {
+    border-radius: 28px;               /* matches the soft rectangular frame in your reference */
+    border: 1px solid rgba(173, 137, 81, 0.5);
+    background: rgba(255, 255, 255, 0.45);
+    padding: 95px 55px;
+}
+
+@media (max-width: 600px) {
+    .floral-frame { padding: 90px 22px; }
+    .flower-img.flower-top-left,
+    .flower-img.flower-bottom-left  { left: -28px; }
+    .flower-img.flower-top-right,
+    .flower-img.flower-bottom-right { right: -28px; }
+    .flower-img.flower-top-left,
+    .flower-img.flower-top-right    { top: -35px; }
+    .flower-img.flower-bottom-left,
+    .flower-img.flower-bottom-right { bottom: -35px; }
+}

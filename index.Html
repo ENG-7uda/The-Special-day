@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Wedding | The Special Day</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+
+            <div class="floral-frame">
+
+                <!-- Realistic flower bouquets (embedded in style.css, mirrored with CSS) -->
+                <span class="flower-img flower-top-left" aria-hidden="true"></span>
+                <span class="flower-img flower-top-right" aria-hidden="true"></span>
+                <span class="flower-img flower-bottom-left" aria-hidden="true"></span>
+                <span class="flower-img flower-bottom-right" aria-hidden="true"></span>
+
+                <span class="subtitle">TOGETHER FOREVER</span>
+
+                <h1>Ahmed <span>&</span> Sara</h1>
+
+                <div class="small-divider">♡</div>
+
+                <p class="hero-description">
+                    Two Souls, One Beautiful Story
+                </p>
+
+                <p class="wedding-date">25 December 2026</p>
+
+                <button class="main-btn" id="exploreBtn">
+                    Explore Our Invitation
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section" id="details">
+
+        <div class="section-heading">
+            <span>THE BIG DAY</span>
+            <h2>Counting Every Moment</h2>
+            <p>Until we begin our forever.</p>
+        </div>
+
+        <div class="countdown" id="countdown">
+
+            <div class="time-box">
+                <span id="days">00</span>
+                <small>Days</small>
+            </div>
+
+            <div class="time-box">
+                <span id="hours">00</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Wedding Details -->
+    <section class="wedding-details">
+
+        <div class="section-heading">
+            <span>JOIN OUR CELEBRATION</span>
+            <h2>Wedding Details</h2>
+        </div>
+
+        <div class="details-container">
+
+            <div class="detail-card">
+                <div class="detail-icon">♡</div>
+                <h3>The Date</h3>
+                <p>December 10, 2026</p>
+                <p>Thursday | 09:00 PM</p>
+            </div>
+
+            <div class="detail-card">
+                <div class="detail-icon">⌖</div>
+                <h3>Veeenna openair</h3>
+                <p>Manzala</p>
+                <p>Egypt</p>
+
+                <a href="https://maps.app.goo.gl/FYV1XhpYXRsSrMcK8"
+                   target="_blank"
+                   class="map-link">
+                    Get Directions
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Guestbook Section -->
+    <section class="guestbook" id="guestbook">
+
+        <div class="section-heading">
+            <span>LEAVE YOUR LOVE</span>
+            <h2>Guestbook</h2>
+            <p>Leave us a message to remember forever ♡</p>
+        </div>
+
+        <form id="guestForm" class="guest-form">
+
+            <input
+                type="text"
+                id="guestName"
+                placeholder="Enter your name *"
+                required
+                maxlength="50"
+            >
+
+            <textarea
+                id="guestMessage"
+                placeholder="Enter your wishes *"
+                required
+                maxlength="500"
+            ></textarea>
+
+            <button type="submit" class="main-btn">
+                Send Wishes ♡
+            </button>
+
+        </form>
+
+        <div class="messages-container">
+
+            <h3>Messages From Our Loved Ones</h3>
+
+            <div id="messagesList">
+
+                <!-- Messages will appear here -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <h2>Moataz & Mena</h2>
+
+        <p>Thank you for being part of our special day.</p>
+
+        <span>Made with ♡ by The Special Day</span>
+
+    </footer>
+
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
